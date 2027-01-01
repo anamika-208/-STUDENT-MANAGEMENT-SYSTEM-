@@ -1,4 +1,6 @@
 #include<iostream>
+#include <iomanip>
+#include<string>
 using namespace std;
 int main(){
 
@@ -58,14 +60,25 @@ case 1: { cout << "Add Students" << endl;
 break;
 
 
-case 2: cout<<"Display Students"<<endl;
-       // cout<<"Total no. of students added : "<<count<<endl;
-       cout<<"Index"<<"  "<<"Name"<<"             "<<"Roll no."<<"  "<<"Marks"<<endl;
-       for(int i=0; i<count; i++){
-        cout<<"  "<<i<<"    "<<name[i]<<"      "<<roll[i]<<"  "<<marks[i]<<endl;
+case 2: {
+         cout << "\nDisplay Students" << endl;
+         cout << left
+         << setw(10) << "Index"
+         << setw(22) << "Name"
+         << setw(12) << "Roll No."
+         << setw(10) << "Marks" << endl;
+         cout << "-----------------------------------------------" << endl;
+         for(int i = 0; i < count; i++)
+        {
+         cout << left
+              << setw(10) << i
+              << setw(22) << name[i]
+              << setw(12) << roll[i]
+              << setw(10) << marks[i] << endl;
+        }
+        break;
         }
 break;
-
 
 case 3: {cout<<"search Student "<<endl;
         int searchRoll;
@@ -148,9 +161,20 @@ case 5: {cout<<"Delete Students"<<endl;
         marks[j]=marks[j+1];
         }
         count--;
-        cout<<"Index"<<" "<<"name"<<"        "<<"Roll no."<<"   "<<"Marks"<<endl;
-        for(int j=0; j<count; j++){
-        cout<<"  "<<j<<"   "<<name[j]<<"     "<<roll[j]<<"       "<<marks[j]<<endl;
+        cout << "\nUpdated Student List\n";
+        cout << left
+             << setw(10) << "Index"
+             << setw(22) << "Name"
+             << setw(12) << "Roll No."
+             << setw(10) << "Marks" << endl;
+       cout << "-----------------------------------------------" << endl;
+       for(int j = 0; j < count; j++)
+       {
+        cout << left
+             << setw(10) << j
+             << setw(22) << name[j]
+             << setw(12) << roll[j]
+             << setw(10) << marks[j] << endl;
         }
         }
         else{cout<<"student not found"<<endl;}
