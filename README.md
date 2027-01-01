@@ -53,7 +53,9 @@ Through this project, I practised arrays, loops, conditional statements, searchi
 Language: C++
 
 **Project Type**: Beginner-level Console Application
+
 **Output**
+
 1.
 <img width="1097" height="920" alt="image" src="https://github.com/user-attachments/assets/60c2bf7e-563b-4909-b2e2-496fb12bc73c" />
 2.
